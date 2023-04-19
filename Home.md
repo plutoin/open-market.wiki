@@ -1,1 +1,1 @@
-Welcome to the open-market wiki!
+### ⚙️ [페이지별 기능 설명](https://github.com/plutoin/open-market/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80%EB%B3%84-%EA%B8%B0%EB%8A%A5)
